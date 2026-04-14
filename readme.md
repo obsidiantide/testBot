@@ -1,5 +1,3 @@
 # Project README
 
-## License
-
-MIT License
+This is an automated project.
