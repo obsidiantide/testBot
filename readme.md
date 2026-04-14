@@ -1,5 +1,5 @@
 # Project README
 
-## Authors
+## Contributing
 
-- Developer
+Pull requests welcome
