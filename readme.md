@@ -1,4 +1,5 @@
 # Project README
 
-This is an automated project.
-# Auto-generated at 2026-04-14 21:26:13.878461
+## Usage
+
+Run the bot with python bot.py
