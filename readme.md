@@ -1,6 +1,5 @@
 # Project README
 
-## Contributing
-
-Pull requests welcome
-# Auto-generated at 2026-04-14 12:56:11.084064
+## Features
+- Feature 1
+- Feature 2
