@@ -1,7 +1,6 @@
 {
-  "version": "1.0.0",
-  "name": "project"
+  "version": "1.2.0",
+  "name": "project",
+  "debug": true,
+  "timeout": 30
 }
-# Auto-generated at 2026-04-15 01:04:05.777280
-# Auto-generated at 2026-04-15 01:04:19.184072
-# Auto-generated at 2026-04-15 01:04:33.318413
