@@ -1,6 +1,6 @@
 # Project README
 
-## Contributing
+## Installation
 
-Pull requests welcome
-# Auto-generated at 2026-04-14 22:18:14.287826
+```bash
+npm install```
