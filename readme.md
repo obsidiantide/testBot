@@ -1,7 +1,5 @@
 # Project README
 
-## Installation
+## Usage
 
-```bash
-npm install```
-# Auto-generated at 2026-04-14 22:11:43.373385
+Run the bot with python bot.py
