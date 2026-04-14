@@ -1,6 +1,5 @@
 # Project README
 
-## Features
-- Feature 1
-- Feature 2
-# Auto-generated at 2026-04-14 16:09:04.636514
+## License
+
+MIT License
