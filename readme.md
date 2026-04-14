@@ -1,5 +1,5 @@
 # Project README
 
-## Usage
+## Contributing
 
-Run the bot with python bot.py
+Pull requests welcome
