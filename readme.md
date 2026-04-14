@@ -1,6 +1,5 @@
 # Project README
 
-## Authors
+## Usage
 
-- Developer
-# Auto-generated at 2026-04-14 18:21:47.525571
+Run the bot with python bot.py
