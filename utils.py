@@ -1,11 +1,4 @@
-import random
+import os
 
-def hello():
-    return 'Hello World'
-
-def goodbye():
-    return 'Goodbye'
-
-def random_number():
-    return random.randint(1, 100)
-# Auto-generated at 2026-04-14 13:03:42.087219
+def get_env():
+    return os.getenv('PATH')
