@@ -1,7 +1,5 @@
 # Project README
 
-## Installation
-
-```bash
-npm install```
-# Auto-generated at 2026-04-14 13:06:38.878609
+## Features
+- Feature 1
+- Feature 2
