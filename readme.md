@@ -1,6 +1,3 @@
 # Project README
 
-## Contributing
-
-Pull requests welcome
-# Auto-generated at 2026-04-14 16:03:23.808561
+This is an automated project.
