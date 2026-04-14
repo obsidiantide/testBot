@@ -1,5 +1,3 @@
 # Project README
 
-## Usage
-
-Run the bot with python bot.py
+This is an automated project.
