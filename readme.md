@@ -1,5 +1,5 @@
 # Project README
 
-## Contributing
+## Changelog
 
-Pull requests welcome
+- Version 1.0
