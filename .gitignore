@@ -1,5 +1,2 @@
-*.log
-node_modules/
-# Auto-generated at 2026-04-14 15:56:00.951374
-# Auto-generated at 2026-04-14 15:56:10.413935
-# Auto-generated at 2026-04-14 15:56:15.972615
+.DS_Store
+*.swp
