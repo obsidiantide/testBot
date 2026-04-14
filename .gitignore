@@ -1,4 +1,2 @@
-dist/
-build/
-# Auto-generated at 2026-04-14 23:38:42.120399
-# Auto-generated at 2026-04-14 23:39:01.188963
+*.log
+node_modules/
