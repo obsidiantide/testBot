@@ -1,5 +1,6 @@
 # Project README
 
-## Contributing
+## Installation
 
-Pull requests welcome
+```bash
+npm install```
