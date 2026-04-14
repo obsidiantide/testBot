@@ -1,5 +1,5 @@
 # Project README
 
-## Usage
-
-Run the bot with python bot.py
+## Features
+- Feature 1
+- Feature 2
