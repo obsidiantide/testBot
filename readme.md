@@ -1,5 +1,5 @@
 # Project README
 
-## Authors
+## Usage
 
-- Developer
+Run the bot with python bot.py
