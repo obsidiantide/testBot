@@ -1,6 +1,3 @@
 # Project README
 
-## License
-
-MIT License
-# Auto-generated at 2026-04-14 17:09:25.731207
+This is an automated project.
