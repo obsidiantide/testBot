@@ -1,6 +1,5 @@
 # Project README
 
-## Installation
+## Authors
 
-```bash
-npm install```
+- Developer
