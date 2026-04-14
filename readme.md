@@ -1,5 +1,5 @@
 # Project README
 
-## Authors
+## Changelog
 
-- Developer
+- Version 1.0
