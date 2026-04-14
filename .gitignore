@@ -1,4 +1,2 @@
-.DS_Store
-*.swp
-# Auto-generated at 2026-04-15 00:34:15.824315
-# Auto-generated at 2026-04-15 00:34:25.510457
+dist/
+build/
