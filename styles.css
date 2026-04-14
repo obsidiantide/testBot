@@ -1,2 +1,3 @@
-button { background: blue; }
-# Auto-generated at 2026-04-14 18:29:13.586261
+@media (max-width: 768px) {
+  body { padding: 10px; }
+}
