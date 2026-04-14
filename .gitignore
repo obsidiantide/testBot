@@ -1,5 +1,2 @@
-node_modules/
-.env
-# Auto-generated at 2026-04-14 12:42:20.305311
-# Auto-generated at 2026-04-14 12:42:24.408709
-# Auto-generated at 2026-04-14 12:42:26.579981
+.DS_Store
+*.swp
