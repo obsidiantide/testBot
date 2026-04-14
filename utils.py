@@ -1,3 +1,2 @@
-def helper():
-    pass
-# Auto-generated at 2026-04-14 21:45:26.604185
+def hello():
+    return 'Hello World'
