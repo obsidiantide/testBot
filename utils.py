@@ -1,3 +1,4 @@
-def helper():
-    pass
-# Auto-generated at 2026-04-15 02:16:15.069654
+import os
+
+def get_env():
+    return os.getenv('PATH')
