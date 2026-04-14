@@ -1,6 +1,3 @@
 # Project README
 
-## Features
-- Feature 1
-- Feature 2
-# Auto-generated at 2026-04-14 16:56:12.303706
+This is an automated project.
