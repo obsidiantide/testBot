@@ -1,2 +1,1 @@
-console.log('Hello');
-# Auto-generated at 2026-04-14 18:38:51.798335
+module.exports = {};
