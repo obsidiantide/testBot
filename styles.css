@@ -1,2 +1,3 @@
-body { margin: 0; }
-# Auto-generated at 2026-04-14 16:02:12.675561
+@media (max-width: 768px) {
+  body { padding: 10px; }
+}
