@@ -1,2 +1,2 @@
-class Utils:
+def helper():
     pass
