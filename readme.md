@@ -1,5 +1,5 @@
 # Project README
 
-## Authors
-
-- Developer
+## Features
+- Feature 1
+- Feature 2
