@@ -1,5 +1,2 @@
+*.log
 node_modules/
-.env
-# Auto-generated at 2026-04-14 17:09:33.356946
-# Auto-generated at 2026-04-14 17:09:35.257317
-# Auto-generated at 2026-04-14 17:09:48.777551
