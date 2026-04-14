@@ -1,7 +1,5 @@
 {
-  "version": "1.0.0",
-  "name": "project"
+  "version": "1.1.0",
+  "name": "project",
+  "debug": false
 }
-# Auto-generated at 2026-04-14 21:30:58.905544
-# Auto-generated at 2026-04-14 21:31:12.225618
-# Auto-generated at 2026-04-14 21:31:23.587488
