@@ -1,5 +1,5 @@
 # Project README
 
-## License
+## Contributing
 
-MIT License
+Pull requests welcome
