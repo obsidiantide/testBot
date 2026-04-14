@@ -1,3 +1,5 @@
 # Project README
 
-This is an automated project.
+## Features
+- Feature 1
+- Feature 2
