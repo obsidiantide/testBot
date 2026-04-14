@@ -1,7 +1,5 @@
 # Project README
 
-## Installation
+## Changelog
 
-```bash
-npm install```
-# Auto-generated at 2026-04-14 23:40:15.285614
+- Version 1.0
