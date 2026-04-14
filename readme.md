@@ -1,6 +1,5 @@
 # Project README
 
-## Authors
+## License
 
-- Developer
-# Auto-generated at 2026-04-14 17:54:17.650150
+MIT License
