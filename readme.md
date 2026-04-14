@@ -1,6 +1,5 @@
 # Project README
 
-## Installation
-
-```bash
-npm install```
+## Features
+- Feature 1
+- Feature 2
