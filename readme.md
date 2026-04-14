@@ -1,6 +1,5 @@
 # Project README
 
-## Contributing
+## License
 
-Pull requests welcome
-# Auto-generated at 2026-04-14 18:25:38.063337
+MIT License
