@@ -1,2 +1,5 @@
-def helper():
-    pass
+def hello():
+    return 'Hello World'
+
+def goodbye():
+    return 'Goodbye'
