@@ -1,6 +1,2 @@
-dist/
-build/
-# Auto-generated at 2026-04-15 00:36:19.665811
-# Auto-generated at 2026-04-15 00:36:30.374542
-# Auto-generated at 2026-04-15 00:36:38.853215
-# Auto-generated at 2026-04-15 00:36:44.254332
+*.log
+node_modules/
