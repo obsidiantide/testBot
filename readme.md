@@ -1,5 +1,5 @@
 # Project README
 
-## Contributing
-
-Pull requests welcome
+## Features
+- Feature 1
+- Feature 2
