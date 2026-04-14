@@ -1,3 +1,2 @@
-function test() {
-  return true;
-}
+const x = 1;
+console.log(x);
