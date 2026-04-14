@@ -1,6 +1,5 @@
 # Project README
 
-## Features
-- Feature 1
-- Feature 2
-# Auto-generated at 2026-04-14 19:40:32.662149
+## Changelog
+
+- Version 1.0
