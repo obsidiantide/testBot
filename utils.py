@@ -1,5 +1,2 @@
-def hello():
-    return 'Hello World'
-
-def goodbye():
-    return 'Goodbye'
+class Utils:
+    pass
