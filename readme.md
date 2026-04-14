@@ -1,6 +1,5 @@
 # Project README
 
-## Installation
+## Usage
 
-```bash
-npm install```
+Run the bot with python bot.py
