@@ -1,6 +1,5 @@
 # Project README
 
-## Changelog
+## Contributing
 
-- Version 1.0
-# Auto-generated at 2026-04-14 20:25:02.878140
+Pull requests welcome
