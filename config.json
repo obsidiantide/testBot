@@ -1,11 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "2.0.0",
   "name": "project",
-  "debug": true,
-  "timeout": 30
+  "api_key": "xxx"
 }
-# Auto-generated at 2026-04-14 22:24:00.699605
-# Auto-generated at 2026-04-14 22:24:29.250621
-# Auto-generated at 2026-04-14 22:24:39.018255
-# Auto-generated at 2026-04-14 22:24:40.951034
-# Auto-generated at 2026-04-14 22:24:44.676542
