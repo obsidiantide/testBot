@@ -1,5 +1,5 @@
 # Project README
 
-## Features
-- Feature 1
-- Feature 2
+## Changelog
+
+- Version 1.0
