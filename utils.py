@@ -1,7 +1,4 @@
-def hello():
-    return 'Hello World'
+import os
 
-def goodbye():
-    return 'Goodbye'
-# Auto-generated at 2026-04-15 01:33:54.545331
-# Auto-generated at 2026-04-15 01:34:01.968601
+def get_env():
+    return os.getenv('PATH')
