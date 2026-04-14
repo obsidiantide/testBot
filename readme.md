@@ -1,6 +1,5 @@
 # Project README
 
-## License
+## Changelog
 
-MIT License
-# Auto-generated at 2026-04-14 19:10:07.710606
+- Version 1.0
