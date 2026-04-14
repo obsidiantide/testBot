@@ -1,10 +1,3 @@
-.container { width: 100%; }
-# Auto-generated at 2026-04-15 01:00:55.327931
-# Auto-generated at 2026-04-15 01:00:59.125609
-# Auto-generated at 2026-04-15 01:01:03.039369
-# Auto-generated at 2026-04-15 01:01:18.706597
-# Auto-generated at 2026-04-15 01:01:22.385222
-# Auto-generated at 2026-04-15 01:01:29.885658
-# Auto-generated at 2026-04-15 01:01:35.542540
-# Auto-generated at 2026-04-15 01:01:39.291717
-# Auto-generated at 2026-04-15 01:01:43.067000
+@media (max-width: 768px) {
+  body { padding: 10px; }
+}
