@@ -1,7 +1,3 @@
-body { margin: 0; }
-# Auto-generated at 2026-04-15 02:19:00.968641
-# Auto-generated at 2026-04-15 02:19:08.410988
-# Auto-generated at 2026-04-15 02:19:12.551158
-# Auto-generated at 2026-04-15 02:19:14.432048
-# Auto-generated at 2026-04-15 02:19:27.775921
-# Auto-generated at 2026-04-15 02:19:51.827049
+@media (max-width: 768px) {
+  body { padding: 10px; }
+}
