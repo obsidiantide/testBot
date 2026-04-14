@@ -1,3 +1,1 @@
-const x = 1;
-console.log(x);
-# Auto-generated at 2026-04-14 12:43:24.616710
+module.exports = {};
