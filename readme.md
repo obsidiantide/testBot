@@ -1,6 +1,5 @@
 # Project README
 
-## Authors
-
-- Developer
-# Auto-generated at 2026-04-14 13:43:01.545234
+## Features
+- Feature 1
+- Feature 2
