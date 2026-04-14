@@ -1,5 +1,5 @@
 # Project README
 
-## License
-
-MIT License
+## Features
+- Feature 1
+- Feature 2
