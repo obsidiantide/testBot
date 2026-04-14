@@ -1,5 +1,5 @@
 # Project README
 
-## Usage
+## License
 
-Run the bot with python bot.py
+MIT License
