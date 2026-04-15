@@ -1,6 +1,3 @@
 # Project README
 
-## Installation
-
-```bash
-npm install```
+This is an automated project.
