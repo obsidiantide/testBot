@@ -1,7 +1,5 @@
 # Project README
 
-## Installation
+## License
 
-```bash
-npm install```
-# Auto-generated at 2026-04-15 07:53:05.382881
+MIT License
