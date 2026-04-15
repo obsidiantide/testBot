@@ -1,6 +1,5 @@
 # Project README
 
-## Features
-- Feature 1
-- Feature 2
-# Auto-generated at 2026-04-15 04:14:21.947799
+## Usage
+
+Run the bot with python bot.py
