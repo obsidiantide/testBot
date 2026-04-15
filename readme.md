@@ -1,5 +1,3 @@
 # Project README
 
-## Authors
-
-- Developer
+This is an automated project.
