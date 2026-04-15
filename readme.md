@@ -1,6 +1,5 @@
 # Project README
 
-## License
+## Usage
 
-MIT License
-# Auto-generated at 2026-04-15 04:33:17.529531
+Run the bot with python bot.py
