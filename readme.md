@@ -1,5 +1,6 @@
 # Project README
 
-## Changelog
+## Installation
 
-- Version 1.0
+```bash
+npm install```
