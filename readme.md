@@ -1,6 +1,5 @@
 # Project README
 
-## Changelog
+## Usage
 
-- Version 1.0
-# Auto-generated at 2026-04-15 05:05:00.962163
+Run the bot with python bot.py
