@@ -1,6 +1,5 @@
 # Project README
 
-## Usage
+## Contributing
 
-Run the bot with python bot.py
-# Auto-generated at 2026-04-15 04:35:50.510245
+Pull requests welcome
