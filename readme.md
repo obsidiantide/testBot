@@ -1,5 +1,5 @@
 # Project README
 
-## Usage
+## Changelog
 
-Run the bot with python bot.py
+- Version 1.0
