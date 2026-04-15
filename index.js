@@ -1,1 +1,3 @@
-console.log('Hello');
+function test() {
+  return true;
+}
