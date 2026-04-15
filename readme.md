@@ -1,6 +1,5 @@
 # Project README
 
-## Authors
+## Contributing
 
-- Developer
-# Auto-generated at 2026-04-15 08:10:33.944395
+Pull requests welcome
