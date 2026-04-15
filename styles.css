@@ -1,6 +1,3 @@
-button { background: blue; }
-# Auto-generated at 2026-04-15 05:30:31.075292
-# Auto-generated at 2026-04-15 05:30:47.788523
-# Auto-generated at 2026-04-15 05:30:51.408211
-# Auto-generated at 2026-04-15 05:31:06.266209
-# Auto-generated at 2026-04-15 05:31:10.099609
+@media (max-width: 768px) {
+  body { padding: 10px; }
+}
