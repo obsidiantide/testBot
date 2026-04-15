@@ -1,7 +1,2 @@
-dist/
-build/
-# Auto-generated at 2026-04-15 05:56:15.464388
-# Auto-generated at 2026-04-15 05:56:42.983847
-# Auto-generated at 2026-04-15 05:56:46.702679
-# Auto-generated at 2026-04-15 05:56:57.621876
-# Auto-generated at 2026-04-15 05:57:25.320911
+node_modules/
+.env
