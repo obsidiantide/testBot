@@ -1,6 +1,5 @@
 # Project README
 
-## Changelog
+## Authors
 
-- Version 1.0
-# Auto-generated at 2026-04-15 08:16:26.406394
+- Developer
