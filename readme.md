@@ -1,5 +1,6 @@
 # Project README
 
-## License
+## Installation
 
-MIT License
+```bash
+npm install```
