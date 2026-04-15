@@ -1,5 +1,5 @@
 # Project README
 
-## Changelog
+## License
 
-- Version 1.0
+MIT License
