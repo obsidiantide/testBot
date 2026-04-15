@@ -1,2 +1,2 @@
-class Utils:
-    pass
+def hello():
+    return 'Hello World'
