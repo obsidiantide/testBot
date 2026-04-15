@@ -1,4 +1,5 @@
-import os
+def hello():
+    return 'Hello World'
 
-def get_env():
-    return os.getenv('PATH')
+def goodbye():
+    return 'Goodbye'
