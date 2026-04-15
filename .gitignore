@@ -1,3 +1,2 @@
-.DS_Store
-*.swp
-# Auto-generated at 2026-04-15 05:38:59.654663
+*.log
+node_modules/
