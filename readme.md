@@ -1,4 +1,6 @@
 # Project README
 
-This is an automated project.
-# Auto-generated at 2026-04-15 06:57:39.485335
+## Installation
+
+```bash
+npm install```
