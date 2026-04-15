@@ -1,3 +1,4 @@
-class Utils:
-    pass
-# Auto-generated at 2026-04-15 05:49:40.690163
+import os
+
+def get_env():
+    return os.getenv('PATH')
