@@ -1,5 +1,3 @@
 # Project README
 
-## Contributing
-
-Pull requests welcome
+This is an automated project.
