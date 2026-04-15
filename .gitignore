@@ -1,4 +1,2 @@
-dist/
-build/
-# Auto-generated at 2026-04-15 04:20:11.666704
-# Auto-generated at 2026-04-15 04:20:15.416167
+node_modules/
+.env
