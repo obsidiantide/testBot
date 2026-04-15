@@ -1,5 +1,3 @@
 # Project README
 
-## Changelog
-
-- Version 1.0
+This is an automated project.
