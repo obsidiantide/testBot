@@ -1,5 +1,5 @@
 # Project README
 
-## Authors
+## License
 
-- Developer
+MIT License
