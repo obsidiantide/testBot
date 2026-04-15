@@ -1,4 +1,1 @@
-function test() {
-  return true;
-}
-# Auto-generated at 2026-04-15 04:39:05.741039
+module.exports = {};
