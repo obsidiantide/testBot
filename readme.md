@@ -1,6 +1,6 @@
 # Project README
 
-## Authors
+## Installation
 
-- Developer
-# Auto-generated at 2026-04-15 03:59:58.439839
+```bash
+npm install```
