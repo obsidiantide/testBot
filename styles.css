@@ -1,4 +1,3 @@
-body { margin: 0; }
-# Auto-generated at 2026-04-15 06:37:27.118860
-# Auto-generated at 2026-04-15 06:38:02.544104
-# Auto-generated at 2026-04-15 06:38:19.537251
+@media (max-width: 768px) {
+  body { padding: 10px; }
+}
