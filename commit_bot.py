@@ -2,6 +2,7 @@
 import os
 import random
 import time
+import argparse
 import subprocess
 from datetime import datetime
 
@@ -41,9 +42,9 @@ class CommitBot:
             ]
         }
     
-    def run_command(self, command):
-        result = subprocess.run(command, shell=True, cwd=self.repo_path, 
-                              capture_output=True, text=True)
+    def run_command(self, args):
+        result = subprocess.run(args, cwd=self.repo_path,
+                                capture_output=True, text=True)
         return result.returncode, result.stdout, result.stderr
     
     @staticmethod
@@ -96,14 +97,14 @@ class CommitBot:
     def commit(self, filename):
         """Make a commit with a random message"""
         # Add the file
-        self.run_command(f'git add "{filename}"')
+        self.run_command(["git", "add", "--", filename])
         
         # Choose a random commit message
         message = random.choice(self.commit_messages)
         message += f" - {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}"
         
         # Make commit
-        returncode, stdout, stderr = self.run_command(f'git commit -m "{message}"')
+        returncode, stdout, stderr = self.run_command(["git", "commit", "-m", message])
         
         if returncode == 0:
             print(f"[OK] Commit successful: {message}")
@@ -139,10 +140,23 @@ class CommitBot:
         print("\n" + "-" * 50)
         print(f"Done! Successfully created {successful_commits}/{num_commits} commits")
 
+def parse_args(argv=None):
+    parser = argparse.ArgumentParser(description="Create a series of commits in a git repository")
+    parser.add_argument("repo_path", nargs="?", default=os.getcwd(),
+                        help="path to the repository (default: current directory)")
+    parser.add_argument("-n", "--num-commits", type=int, default=20,
+                        help="number of commits to create (default: 20)")
+    parser.add_argument("-d", "--delay", type=float, default=3,
+                        help="seconds to wait between commits (default: 3)")
+    args = parser.parse_args(argv)
+    if args.num_commits < 1:
+        parser.error("--num-commits must be at least 1")
+    if args.delay < 0:
+        parser.error("--delay cannot be negative")
+    return args
+
+
 if __name__ == "__main__":
-    # Repository path
-    repo_path = r"c:\Users\ClassTime\Documents\GitHub\testBot"
-    
-    # Create and run bot
-    bot = CommitBot(repo_path, delay=3)
-    bot.run(num_commits=20)
+    args = parse_args()
+    bot = CommitBot(args.repo_path, delay=args.delay)
+    bot.run(num_commits=args.num_commits)
