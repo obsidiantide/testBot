@@ -46,6 +46,21 @@ class CommitBot:
                               capture_output=True, text=True)
         return result.returncode, result.stdout, result.stderr
     
+    @staticmethod
+    def comment_line(filename, text):
+        """Return a comment in the file's own syntax, or None if it has none"""
+        ext = os.path.splitext(filename)[1].lower()
+        if ext in (".py", ".sh", ".yml", ".yaml"):
+            return f"# {text}"
+        if ext in (".js", ".ts"):
+            return f"// {text}"
+        if ext == ".css":
+            return f"/* {text} */"
+        if ext == ".md":
+            return f"<!-- {text} -->"
+        # JSON and unknown formats have no safe comment syntax
+        return None
+
     def make_random_change(self):
         """Create a random change in a file"""
         if not os.path.exists(self.repo_path):
@@ -65,9 +80,13 @@ class CommitBot:
                 existing_content = f.read()
             # With a 50% chance, add a new line
             if random.random() > 0.5:
-                content = existing_content + f"\n# Auto-generated at {datetime.now()}"
+                marker = self.comment_line(filename, f"Auto-generated at {datetime.now()}")
+                if marker:
+                    content = existing_content + "\n" + marker
         else:
-            content = content + f"\n# Created at {datetime.now()}"
+            marker = self.comment_line(filename, f"Created at {datetime.now()}")
+            if marker:
+                content = content + "\n" + marker
         
         with open(filepath, 'w', encoding='utf-8') as f:
             f.write(content)
